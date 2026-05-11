@@ -137,6 +137,7 @@ function checkoutWhatsApp() {
   msg += `💰 *Total: ${formatRp(grandTotal)}*%0A%0A`;
   msg += `👤 Nama: ${name}%0A`;
   msg += `📍 Alamat: ${address}%0A%0A`;
+  msg += `NOTE : Jarak Lebih Dari 5Km Dikenakan Tambahan Biaya Ongkir 2500/Km%0A%0A`;
   msg += `Terima kasih! 🙏`;
 
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`;
